@@ -41,8 +41,8 @@ YaBooks — неофициальное приложение для чтения 
 Для этого нужен Node.js 22 или новее:
 
 ```bash
-git clone <адрес репозитория>
-cd yabooks-desktop
+git clone https://github.com/VenskijNick/yandex-books-desktop.git
+cd yandex-books-desktop
 npm install
 npm run dist:mac     # macOS: .dmg появится в папке release/
 npm run dist:linux   # Linux: .AppImage появится в папке release/
