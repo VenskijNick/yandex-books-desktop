@@ -1,0 +1,12 @@
+node_modules
+out
+release
+dist
+*.log
+.DS_Store
+test-results
+playwright-report
+.yb-e2e
+*.tsbuildinfo
+tests
+.github

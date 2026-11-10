@@ -1,0 +1,40 @@
+appId: io.github.yabooks.desktop
+productName: YaBooks
+copyright: Unofficial client. Not affiliated with Yandex.
+directories:
+  buildResources: build
+  output: release/${version}
+files:
+  - out/**
+  - resources/**
+  - package.json
+asar: true
+
+mac:
+  category: public.app-category.books
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+  identity: null
+  hardenedRuntime: false
+  darkModeSupport: true
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}
+dmg:
+  title: ${productName} ${version}
+
+linux:
+  target:
+    - target: AppImage
+      arch: [x64]
+  category: Office
+  synopsis: Неофициальный клиент Яндекс Книг
+  description: Читайте и слушайте Яндекс Книги на Linux — библиотека, поиск и аудиоплеер с поддержкой MPRIS.
+  icon: build/icon.png
+  executableName: yabooks
+  syncDesktopName: true
+  artifactName: ${productName}-${version}-linux-${arch}.${ext}
+  desktop:
+    entry:
+      Name: YaBooks
+      Comment: Неофициальный клиент Яндекс Книг
+      Keywords: books;audiobooks;reader;yandex;
